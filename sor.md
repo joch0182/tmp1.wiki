@@ -14,6 +14,17 @@ This is a common example of a simple Smart Order Routing strategy:
 Having the initial Order Book:
 
 
+{|
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
+
 
 {| 
  |Preferred venue
