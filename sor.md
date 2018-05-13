@@ -23,7 +23,7 @@ Initial Order Book:
 
 2) Aggressive child to grab opportunity on preferable venue created: Buy IOC 100@21.5;
 
-3) Aggressive child to grab opportunity on Venue 1 created: Buy IOC 200@21.5;
+3) Aggressive child to grab opportunity on Venue 1 created: Buy IOC (Immediate Or Cancel) 200@21.5;
 
 4) The remaining part placed passive to the Preferred venue:
 
