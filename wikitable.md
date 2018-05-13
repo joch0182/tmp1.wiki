@@ -1,6 +1,6 @@
 Very simple table, one cell per line of MediaWiki markup:
 
-{|
+|
 |Orange
 |Apple
 |-
@@ -9,7 +9,7 @@ Very simple table, one cell per line of MediaWiki markup:
 |-
 |Butter
 |Ice cream 
-|}
+|
 
 Small table, one row per line of MediaWiki markup:
 
