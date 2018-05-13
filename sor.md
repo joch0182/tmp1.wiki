@@ -12,10 +12,10 @@
 This is a common example of a simple Smart Order Routing strategy:
 
 Having the initial Order Book:
-{| class="wikitable" style="text-align:center"
-! colspan="2" |Preferred venue
-! colspan="2" |Venue 1
-! colspan="2" |Venue 2
+{| 
+ |Preferred venue
+|Venue 1
+|Venue 2
 |-
 |Buy
 |Sell 
